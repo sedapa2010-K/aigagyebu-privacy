@@ -34,7 +34,7 @@
   <li>Payment and deposit alerts (only with your consent): to record payments automatically. Kept briefly on the device until the app is opened, then turned into records and the alert text is deleted</li>
   <li>My savings (names, banks, amounts, payment history): to show your savings, stored on your device</li>
   <li>Settings such as budgets, categories and learned rules: stored on your device</li>
-  <li>PIN (as a hash) and biometric registration: app lock, stored on your device (the PIN itself is never stored)</li>
+  <li>PIN (as a hash): app lock, stored on your device (the PIN itself is never stored)</li>
 </ul>
 
 <h2>3. Reading payment alerts (notification access)</h2>
@@ -43,8 +43,9 @@
 <h2>4. Internet use (exchange rates)</h2>
 <p>When &#39;Use live exchange rates&#39; is on, the app downloads a KRW exchange-rate table at most once a day from a public service (ExchangeRate-API, open.er-api.com) to convert overseas payments. The request contains none of your information such as amounts, merchants or records. As with any internet request, the service can see your device&#39;s IP address. You can turn this off in Settings › Auto entry › Installments &amp; overseas.</p>
 
-<h2>5. Notifications (app icon badge)</h2>
+<h2>5. Notifications (app icon badge, payment reminders)</h2>
 <p>If you allow it, the app shows a &#39;{N} pending to review&#39; notification and an icon badge. It never includes amounts or merchants.</p>
+<p>If you turn on reminders in Tools › Payment schedule, the app schedules due-date reminders on your phone using the name you entered. They never include amounts, and the schedule is never sent off your device.</p>
 
 <h2>6. Backup and export</h2>
 <p>You can create password-encrypted backups or CSV/Excel files and share them yourself. You decide where they go; the developer has no access to them.</p>
